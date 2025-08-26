@@ -13,17 +13,18 @@ import Link from "next/link";
 const SidebarLayout = () => {
   return (
     <>
-      <div className="xl:block hidden">
+      <div className="xl:block hidden ">
         <div className="flex">
           <Sidebar
-            className="fixed menu-sidebar bg-white dark:bg-dark z-[3]"
+            className="fixed menu-sidebar bg-red-500"
             aria-label="Sidebar with multi-level dropdown example"
           >
             <div className={`px-6 flex items-center brand-logo overflow-hidden`}>
               <FullLogo />
             </div>
 
-            <SimpleBar className="h-[calc(100vh_-_270px)]">
+{/* [calc(100vh_-_270px)] */}
+            <SimpleBar className="h-full">
               <Sidebar.Items className={`px-6`}>
                 <Sidebar.ItemGroup className="sidebar-nav">
                   {SidebarContent.map((item, index) => (
@@ -48,7 +49,7 @@ const SidebarLayout = () => {
               </Sidebar.Items>
             </SimpleBar>
               {/* Offer Banner */}
-            <div className="mt-9 px-6 pb-6">
+            {/* <div className="mt-9 px-6 pb-6">
             <div className="flex w-full bg-lightprimary p-6 rounded-md">
                 <div className="lg:w-8/12 w-full">
                  <h5 className="text-base text-link dark:text-darklink">
@@ -60,7 +61,7 @@ const SidebarLayout = () => {
                 <Image src={rocket} alt="rocket" />
                 </div>
               </div>
-            </div>
+            </div> */}
           </Sidebar>
         </div>
       </div>
