@@ -6,10 +6,10 @@ export interface ChildItem {
   item?: any;
   url?: any;
   color?: string;
-  disabled?:boolean,
-  subtitle?:string,
-  badge?:boolean,
-  badgeType?:string,
+  disabled?: boolean;
+  subtitle?: string;
+  badge?: boolean;
+  badgeType?: string;
 }
 
 export interface MenuItem {
@@ -21,12 +21,11 @@ export interface MenuItem {
   items?: MenuItem[];
   children?: ChildItem[];
   url?: any;
-  disabled?:boolean,
-  subtitle?:string,
-  badgeType?:string,
-  badge?:boolean,
+  disabled?: boolean;
+  subtitle?: string;
+  badgeType?: string;
+  badge?: boolean;
 }
-
 
 import { uniqueId } from "lodash";
 
@@ -36,11 +35,40 @@ const SidebarContent: MenuItem[] = [
     children: [
       {
         name: "Dashboard",
-        icon: 'tabler:aperture',
+        icon: "tabler:aperture",
         id: uniqueId(),
         url: "/",
       },
-
+      {
+        name: "Users",
+        icon: "tabler:aperture",
+        id: uniqueId(),
+        url: "/",
+      },
+      {
+        name: "Ceremonys",
+        icon: "tabler:aperture",
+        id: uniqueId(),
+        url: "/",
+      },
+      {
+        name: "Questions",
+        icon: "tabler:aperture",
+        id: uniqueId(),
+        url: "/",
+      },
+      {
+        name: "Ceremony Questions",
+        icon: "tabler:aperture",
+        id: uniqueId(),
+        url: "/",
+      },
+      {
+        name: "Chapters",
+        icon: "tabler:aperture",
+        id: uniqueId(),
+        url: "/",
+      },
     ],
   },
   {
@@ -48,19 +76,19 @@ const SidebarContent: MenuItem[] = [
     children: [
       {
         name: "Typography",
-        icon: 'tabler:a-b-2',
+        icon: "tabler:a-b-2",
         id: uniqueId(),
         url: "/utilities/typography",
       },
       {
         name: "Order Table",
-        icon: 'tabler:table',
+        icon: "tabler:table",
         id: uniqueId(),
         url: "/utilities/table",
       },
       {
         name: "Form",
-        icon: 'tabler:brand-terraform',
+        icon: "tabler:brand-terraform",
         id: uniqueId(),
         url: "/utilities/form",
       },
@@ -69,28 +97,26 @@ const SidebarContent: MenuItem[] = [
   {
     heading: "Extra",
     children: [
-            {
+      {
         name: "Profile",
-        icon: 'tabler:user-circle',
+        icon: "tabler:user-circle",
         id: uniqueId(),
         url: "/user-profile",
       },
       {
         name: "Icons",
-        icon: 'tabler:mood-smile',
+        icon: "tabler:mood-smile",
         id: uniqueId(),
         url: "/icons/tabler",
       },
       {
         name: "Sample Page",
-        icon: 'tabler:aperture',
+        icon: "tabler:aperture",
         id: uniqueId(),
         url: "/sample-page",
       },
     ],
   },
-
-
 ];
 
 export default SidebarContent;
